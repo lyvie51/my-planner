@@ -1,1 +1,1 @@
-const CONFIG={clientId:'YOUR_GOOGLE_CLIENT_ID',api:'YOUR_APPS_SCRIPT_EXEC_URL'};
+const CONFIG={clientId:'235829479611-0o01epq0fmroprpe92rrqvmm421m8ref.apps.googleusercontent.com',api:'https://script.google.com/macros/s/AKfycby_WcHAdNlR4oQfjxd30WEDR3QJdSgl3hbVFJoG_LayTKbXlPP9KiFiJSqBfu9HFV9yIg/exec'};
